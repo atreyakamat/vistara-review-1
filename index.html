@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VistaraBI Review 1 - Presentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Controls -->
+        <div class="navigation">
+            <button class="nav-btn prev-btn" id="prevBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <span class="slide-counter" id="slideCounter">1 / 12</span>
+            <button class="nav-btn next-btn" id="nextBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Slides Container -->
+        <div class="slides-wrapper">
+            <!-- Slide 1: Title Slide -->
+            <div class="slide active" data-slide="1">
+                <div class="slide-content title-slide">
+                    <h1>VistaraBI: Goal-Oriented Conversational BI System for Multi-Domain Business Optimization</h1>
+                    <h2>PROJECT REVIEW 1 - THEORETICAL FOUNDATION</h2>
+                    <div class="team-info">
+                        <div class="team-section">
+                            <h3>Team Members</h3>
+                            <p><strong>Atreya Kamat</strong> - AI/ML Research & System Design</p>
+                            <p><strong>Harsh Natekar</strong> - Frontend Development & UI/UX</p>
+                            <p><strong>Parth Burye</strong> - Backend Development & Database Design</p>
+                        </div>
+                        <div class="institution-info">
+                            <p><strong>Agnel Institute of Technology and Design</strong></p>
+                            <p>Computer Engineering Department</p>
+                            <p><strong>Guides:</strong> Prof. Nora Naik, Co-guide: Shrikrishna Narvekar</p>
+                            <p><strong>Timeline:</strong> August 2025 - July 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Project Concept -->
+            <div class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h1>PROJECT CONCEPT</h1>
+                    <div class="concept-content">
+                        <div class="concept-description">
+                            <p class="main-description">AI-powered conversational BI platform that transforms raw business files into intelligent dashboards with goal-oriented strategic recommendations</p>
+                        </div>
+                        <div class="differentiators">
+                            <h3>Key Differentiators</h3>
+                            <ul>
+                                <li>Automated data cleaning for real-world messy files</li>
+                                <li>Conversational AI guidance for non-technical users</li>
+                                <li>Goal-to-KIP mapping for strategic insights</li>
+                                <li>SME-focused design and accessibility</li>
+                            </ul>
+                        </div>
+                        <div class="target-audience">
+                            <h3>Target Audience</h3>
+                            <p>Small and Medium Enterprises (SMEs)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Problem Statement -->
+            <div class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h1>PROBLEM STATEMENT</h1>
+                    <h2 class="problem-header">Traditional BI tools lack intelligent guidance for SMEs</h2>
+                    <div class="problems-grid">
+                        <div class="problem-item">
+                            <h4>Complex Interfaces</h4>
+                            <p>Require technical expertise for navigation</p>
+                        </div>
+                        <div class="problem-item">
+                            <h4>Data Prerequisites</h4>
+                            <p>Need pre-cleaned, structured data</p>
+                        </div>
+                        <div class="problem-item">
+                            <h4>Limited Intelligence</h4>
+                            <p>Only provide visualizations without strategic guidance</p>
+                        </div>
+                        <div class="problem-item">
+                            <h4>Goal Disconnect</h4>
+                            <p>Cannot map business goals to actionable KPIs</p>
+                        </div>
+                    </div>
+                    <div class="statistics">
+                        <div class="stat-item">
+                            <span class="stat-number">70%</span>
+                            <span class="stat-label">of SMEs struggle with BI complexity</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">30%</span>
+                            <span class="stat-label">effectively use data for decisions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Objectives -->
+            <div class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h1>OBJECTIVES</h1>
+                    <h2 class="objectives-header">Develop intelligent BI assistant with conversational AI guidance</h2>
+                    <div class="objectives-grid">
+                        <div class="objective-box">
+                            <h3>1. Automated Data Intelligence</h3>
+                            <ul>
+                                <li>Accept raw files without preprocessing</li>
+                                <li>Intelligent data cleaning and schema detection</li>
+                                <li>Business domain classification using AI</li>
+                            </ul>
+                        </div>
+                        <div class="objective-box">
+                            <h3>2. Conversational Interface</h3>
+                            <ul>
+                                <li>Natural language queries for data exploration</li>
+                                <li>Context-aware responses and recommendations</li>
+                                <li>Goal-oriented dialogue for strategic planning</li>
+                            </ul>
+                        </div>
+                        <div class="objective-box">
+                            <h3>3. Strategic Intelligence Engine</h3>
+                            <ul>
+                                <li>Automated KIP extraction based on business domain</li>
+                                <li>Goal-to-KIP mapping system</li>
+                                <li>Actionable business recommendations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Generic Block Diagram -->
+            <div class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h1>GENERIC BLOCK DIAGRAM</h1>
+                    <div class="block-diagram">
+                        <div class="flow-item">Data Upload</div>
+                        <div class="arrow">↓</div>
+                        <div class="flow-item">Data Cleaning</div>
+                        <div class="arrow">↓</div>
+                        <div class="flow-item">Domain Detection</div>
+                        <div class="arrow">↓</div>
+                        <div class="flow-item">KIP Extraction</div>
+                        <div class="arrow">↓</div>
+                        <div class="flow-item">Dashboard Generation</div>
+                        <div class="arrow">↓</div>
+                        <div class="flow-item">AI Chat Interface</div>
+                        <div class="arrow">↓</div>
+                        <div class="flow-item">Goal Mapping</div>
+                        <div class="arrow">↓</div>
+                        <div class="flow-item">Strategy Canvas</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Literature Survey Overview -->
+            <div class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h1>LITERATURE SURVEY - OVERVIEW</h1>
+                    <h2>Comprehensive Analysis: 20+ Recent Research Papers (2020-2025)</h2>
+                    <div class="literature-categories">
+                        <div class="category-item">
+                            <div class="category-count">7</div>
+                            <div class="category-name">Conversational AI for Business Intelligence</div>
+                        </div>
+                        <div class="category-item">
+                            <div class="category-count">6</div>
+                            <div class="category-name">Automated KIP Detection & Dashboard Generation</div>
+                        </div>
+                        <div class="category-item">
+                            <div class="category-count">4</div>
+                            <div class="category-name">AI-Powered Business Intelligence Systems</div>
+                        </div>
+                        <div class="category-item">
+                            <div class="category-count">3</div>
+                            <div class="category-name">SME Business Intelligence Challenges</div>
+                        </div>
+                    </div>
+                    <div class="research-gap">
+                        <h3>Research Gap Identified</h3>
+                        <p>Limited integration of conversational AI with goal-oriented strategic planning in SME-focused BI systems</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Literature Survey Key Papers -->
+            <div class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h1>LITERATURE SURVEY - KEY PAPERS</h1>
+                    <div class="papers-list">
+                        <div class="paper-item">F. Y. M. Dahish - "Impact of Conversational AI on BI" (2024)</div>
+                        <div class="paper-item">M. T. Rossi - "Model-Driven Dashboard Generation" (2024)</div>
+                        <div class="paper-item">J. Jiang - "SiriusBI: End-to-End BI Enhanced by LLMs" (2024)</div>
+                        <div class="paper-item">Z. Yu - "Pre-trained KIP Anomaly Detection Model" (2024)</div>
+                        <div class="paper-item">A. Tripathi - "End-to-End Text-to-SQL with LLMs" (2024)</div>
+                        <div class="paper-item">S. Praveen - "Survey on Automatic Dashboard Recommendation" (2024)</div>
+                        <div class="paper-item">Y. Liu - "LADV: Deep Learning Dashboard Authoring" (2020)</div>
+                        <div class="paper-item">A. I. Elizade - "SME Data Visualization Challenges" (2024)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Software Requirements -->
+            <div class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h1>SOFTWARE REQUIREMENTS</h1>
+                    <div class="requirements-grid">
+                        <div class="req-category">
+                            <h3>Frontend</h3>
+                            <ul>
+                                <li>React.js</li>
+                                <li>Tailwind CSS</li>
+                                <li>Chart.js/Plotly</li>
+                                <li>Zustand</li>
+                            </ul>
+                        </div>
+                        <div class="req-category">
+                            <h3>Backend</h3>
+                            <ul>
+                                <li>Node.js</li>
+                                <li>Express.js</li>
+                                <li>PostgreSQL</li>
+                                <li>Prisma ORM</li>
+                            </ul>
+                        </div>
+                        <div class="req-category">
+                            <h3>AI Engine</h3>
+                            <ul>
+                                <li>Ollama + DeepSeek (primary)</li>
+                                <li>OpenAI GPT fallback</li>
+                                <li>LangChain</li>
+                            </ul>
+                        </div>
+                        <div class="req-category">
+                            <h3>Development Tools</h3>
+                            <ul>
+                                <li>Git</li>
+                                <li>Docker</li>
+                                <li>VS Code</li>
+                                <li>Postman</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Hardware Requirements -->
+            <div class="slide" data-slide="9">
+                <div class="slide-content">
+                    <h1>HARDWARE REQUIREMENTS</h1>
+                    <div class="hardware-grid">
+                        <div class="hardware-section">
+                            <h3>Development Environment</h3>
+                            <ul>
+                                <li>8GB+ RAM laptops</li>
+                                <li>Multi-core processors</li>
+                                <li>256GB SSD storage</li>
+                            </ul>
+                        </div>
+                        <div class="hardware-section">
+                            <h3>Production Deployment</h3>
+                            <ul>
+                                <li>Vercel (frontend hosting)</li>
+                                <li>Railway/AWS (backend hosting)</li>
+                                <li>PostgreSQL cloud instance</li>
+                                <li>Hybrid local/cloud AI setup</li>
+                            </ul>
+                        </div>
+                        <div class="hardware-section">
+                            <h3>Scalability Considerations</h3>
+                            <ul>
+                                <li>Auto-scaling backend services</li>
+                                <li>CDN for global distribution</li>
+                                <li>Load balancing for high availability</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Scope -->
+            <div class="slide" data-slide="10">
+                <div class="slide-content">
+                    <h1>SCOPE</h1>
+                    <div class="scope-grid">
+                        <div class="scope-column in-scope">
+                            <h3>IN SCOPE</h3>
+                            <ul>
+                                <li>Multi-domain BI (ecommerce, SaaS, retail, services)</li>
+                                <li>Raw file processing (CSV, Excel, PDF)</li>
+                                <li>Conversational AI interface</li>
+                                <li>Goal-to-KIP mapping</li>
+                                <li>Dashboard generation and export</li>
+                                <li>Forecasting and analytics</li>
+                            </ul>
+                        </div>
+                        <div class="scope-column out-scope">
+                            <h3>OUT OF SCOPE</h3>
+                            <ul>
+                                <li>Real-time streaming data</li>
+                                <li>Mobile application</li>
+                                <li>Enterprise SSO</li>
+                                <li>ERP/CRM integration</li>
+                                <li>Multi-language support</li>
+                                <li>On-premise deployment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Success Metrics & Timeline -->
+            <div class="slide" data-slide="11">
+                <div class="slide-content">
+                    <h1>SUCCESS METRICS & TIMELINE</h1>
+                    <div class="metrics-timeline">
+                        <div class="success-metrics">
+                            <h3>Success Metrics</h3>
+                            <ul>
+                                <li>Sub-3-second dashboard generation</li>
+                                <li>85%+ accuracy in KIP recommendations</li>
+                                <li>Zero training required for users</li>
+                                <li>Support for 100MB+ datasets</li>
+                            </ul>
+                        </div>
+                        <div class="project-timeline">
+                            <h3>Project Timeline</h3>
+                            <div class="timeline-phases">
+                                <div class="phase">Foundation (Aug-Sep 2025)</div>
+                                <div class="phase">Core Development (Oct 2025-Feb 2026)</div>
+                                <div class="phase">Integration & Testing (Mar-May 2026)</div>
+                                <div class="phase">Final Polish (Jun-Jul 2026)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Conclusion -->
+            <div class="slide" data-slide="12">
+                <div class="slide-content conclusion-slide">
+                    <h1>CONCLUSION</h1>
+                    <div class="conclusion-content">
+                        <div class="innovations">
+                            <h3>Key Innovations</h3>
+                            <ul>
+                                <li>Conversational AI-driven BI platform</li>
+                                <li>Automated goal-to-KIP mapping system</li>
+                                <li>SME-focused intelligent data processing</li>
+                            </ul>
+                        </div>
+                        <div class="market-opportunity">
+                            <h3>Market Opportunity</h3>
+                            <p><strong>90% of businesses are SMEs</strong> - representing a vast untapped market for intelligent BI solutions</p>
+                        </div>
+                        <div class="expected-impact">
+                            <h3>Expected Impact</h3>
+                            <p>Transform how small businesses understand their data and make strategic decisions</p>
+                        </div>
+                        <div class="thank-you">
+                            <h2>Ready to revolutionize SME business intelligence</h2>
+                            <h1>Thank You</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
